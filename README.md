@@ -106,6 +106,15 @@
       <sub>🔒 <i>Projeto de TCC em andamento (repositório privado)</i></sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/MarllonAnisio/Guide-Antigravity">🚀 Guide-Antigravity</a></h3>
+      <p>Guia completo (<strong>Obsidian Vault</strong> &amp; GitHub) em português sobre engenharia agêntica, <strong>Google Antigravity</strong>, ecossistema Gemini, MCP, orquestração multi-agente, swarms e playbooks profissionais.</p>
+      <p>
+        <code>Agentic Engineering</code> <code>Google Antigravity</code> <code>AI Agents</code> <code>MCP</code> <code>Multi-Agent</code> <code>Obsidian</code>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
